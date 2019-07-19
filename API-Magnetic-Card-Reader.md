@@ -5,6 +5,7 @@
 * `pollEvent() -> player, data`: poll an event (if any) returning the player who swiped and his card's data
 * `setBusy(boolean)`: enable the orange LED
 * `setRejected(boolean)`: enable the red LED
+* `getState() -> string`: get the state of the peripheral (`idle`, `waiting_card`, `waiting_card_write`, `busy`, `rejected`)
 
 
 ## Note
