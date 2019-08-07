@@ -1,9 +1,20 @@
+## Description
+
+The **RFID Antenna** permits to detect the **RFID Cards** hold by the players within a range.
+
 ## Available methods
 
-* `scan()`: run a scan around the antenna
-* `pollEvent() -> player, data`: poll an event (if any) returning a detected card and its owner
+* `pollEvent() -> player, data`: Poll an event (if any) returning the player detected and his card
+* `scan()`: Look for nearby cards
 
-## Example
+
+## Notes
+
+If a player has more than one card in his inventory, multiple events will be pushed.
+
+## Examples
+
+### Scan for nearby cards
 
 ```lua
 local component = require("component")
@@ -21,4 +32,5 @@ while true do
 
   os.sleep(1)
 end
+
 ```

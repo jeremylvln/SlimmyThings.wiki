@@ -1,10 +1,21 @@
+## Description
+
+The **RFID Writer** writes some data on a **RFID Card**.
+
 ## Available methods
 
-* `writeData(string)`: sets the reader in write mode (will write the first swipe)
-* `getProgress() -> integer, integer`: get the number of elapsed ticks and the total needed
-* `getState() -> string`: get the state of the peripheral (`idle`, `waiting_card`, `busy`)
+* `writeData(string)`: Sets the reader in *write mode* (will write the first card inserted)
+* `getProgress() -> integer, integer`: Sets the reader in *write mode* (will write the first card inserted)
+* `getState() -> string`: Get the state of the peripheral (`idle`, `waiting_card`, `busy`)
 
-## Example
+
+## Notes
+
+This peripheral needs some time to write the card, the progress can be retreived using the `getProgress()` method
+
+## Examples
+
+### Write a RFID card showing the progress
 
 ```lua
 local component = require("component")
@@ -19,4 +30,5 @@ while progress ~= total do
   os.sleep(0.1)
   progress, total = writer.getProgress()
 end
+
 ```
