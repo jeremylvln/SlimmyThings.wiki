@@ -7,8 +7,9 @@ The **Magnetic Card Reader** reads a **Magnetic Card** swiped by a player.
 * `pollEvent() -> player, data`: Poll an event (if any) returning the player who swiped and his card's data
 * `readData()`: Sets the reader in *read mode*
 * `writeData(string)`: Sets the reader in *write mode* (will write the first swiped card)
-* `setBusy(boolean)`: Enable the orange LED
-* `setRejected(boolean)`: Enable the red LED
+* `setIdle()`: Disable all the LEDs
+* `setBusy()`: Enable the orange LED
+* `setRejected()`: Enable the red LED
 * `getState() -> string`: Get the state of the peripheral (`idle`, `waiting_card`, `waiting_card_write`, `busy`, `rejected`)
 
 
